@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convite de Aniversário</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 500px;
+      margin: 20px auto;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      overflow: hidden;
+    }
+    img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .buttons {
+      padding: 20px;
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      margin: 10px 0;
+      padding: 15px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      text-decoration: none;
+      color: #fff;
+      transition: 0.3s;
+    }
+    .btn-confirm {
+      background-color: #4CAF50;
+    }
+    .btn-confirm:hover {
+      background-color: #45a049;
+    }
+    .btn-location {
+      background-color: #2196F3;
+    }
+    .btn-location:hover {
+      background-color: #0b7dda;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Sua imagem local -->
+    <img src="convite.png" alt="Convite de aniversário">
+    
+    <div class="buttons">
+      <!-- Botão com mensagem automática no WhatsApp -->
+      <a href="https://wa.me/5588988578268?text=Confirmo+minha+presença+no+aniversário+do+Theo!+🎉🦖" 
+         class="btn btn-confirm">
+         ✅ Confirmar Presença
+      </a>
+
+      <!-- Botão com link do local -->
+      <a href="https://maps.app.goo.gl/FWjtrrs6BJA8fJtD7" class="btn btn-location">
+        📍 Ver Localização
+      </a>
+    </div>
+  </div>
+</body>
+</html>
