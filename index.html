@@ -27,19 +27,23 @@
     }
     .buttons {
       padding: 20px;
+      display: flex;
+      justify-content: center; /* centraliza */
+      gap: 15px;              /* espaço entre botões */
+      flex-wrap: wrap;        /* quebra linha no celular */
     }
     .btn {
-      display: block;
-      width: 100%;
-      margin: 10px 0;
-      padding: 15px;
-      font-size: 18px;
+      display: inline-block;
+      padding: 12px 20px;
+      font-size: 16px;
       border: none;
-      border-radius: 10px;
+      border-radius: 12px;
       cursor: pointer;
       text-decoration: none;
       color: #fff;
       transition: 0.3s;
+      min-width: 150px; /* largura mínima */
+      text-align: center;
     }
     .btn-confirm {
       background-color: #4CAF50;
